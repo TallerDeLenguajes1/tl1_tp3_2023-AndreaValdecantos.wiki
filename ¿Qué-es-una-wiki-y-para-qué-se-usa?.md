@@ -1,0 +1,1 @@
+La wiki de un repositorio es una sección que sirve para alojar documentación. En ella se puede compartir contenido de formato largo sobre un proyecto, como cómo usarlo, cómo se diseñó o sus principios básicos.
